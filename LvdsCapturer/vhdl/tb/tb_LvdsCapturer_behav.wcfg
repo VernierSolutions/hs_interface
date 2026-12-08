@@ -1,0 +1,508 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_LvdsCapturer_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="hw_lvdscapturer" />
+            <top_module name="mcmm_utils" />
+            <top_module name="tb_LvdsCapturer" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="94,391.725 ns"></ZoomStartTime>
+      <ZoomEndTime time="97,516.726 ns"></ZoomEndTime>
+      <Cursor1Time time="95,301.036 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="260"></NameColumnWidth>
+      <ValueColumnWidth column_width="114"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="10" />
+   <wave_markers>
+      <marker label="" time="22125000" />
+      <marker label="" time="328975000" />
+      <marker label="" time="24335000" />
+      <marker label="" time="45425100" />
+      <marker label="" time="33120100" />
+   </wave_markers>
+   <wvobject type="group" fp_name="group2082">
+      <obj_property name="label">MMCM</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject type="other" fp_name="/tb_LvdsCapturer/MCMM4_BASE_inst/CLKIN1_PERIOD">
+         <obj_property name="ElementShortName">CLKIN1_PERIOD</obj_property>
+         <obj_property name="ObjectShortName">CLKIN1_PERIOD</obj_property>
+      </wvobject>
+      <wvobject type="other" fp_name="/tb_LvdsCapturer/MCMM4_BASE_inst/CLKOUT0_PERIOD">
+         <obj_property name="ElementShortName">CLKOUT0_PERIOD</obj_property>
+         <obj_property name="ObjectShortName">CLKOUT0_PERIOD</obj_property>
+      </wvobject>
+      <wvobject type="logic" fp_name="/tb_LvdsCapturer/MCMM4_BASE_inst/RST">
+         <obj_property name="ElementShortName">RST</obj_property>
+         <obj_property name="ObjectShortName">RST</obj_property>
+      </wvobject>
+      <wvobject type="logic" fp_name="/tb_LvdsCapturer/MCMM4_BASE_inst/PWRDWN">
+         <obj_property name="ElementShortName">PWRDWN</obj_property>
+         <obj_property name="ObjectShortName">PWRDWN</obj_property>
+      </wvobject>
+      <wvobject type="logic" fp_name="/tb_LvdsCapturer/MCMM4_BASE_inst/LOCKED">
+         <obj_property name="ElementShortName">LOCKED</obj_property>
+         <obj_property name="ObjectShortName">LOCKED</obj_property>
+      </wvobject>
+      <wvobject type="logic" fp_name="/tb_LvdsCapturer/MCMM4_BASE_inst/CLKIN1">
+         <obj_property name="ElementShortName">CLKIN1</obj_property>
+         <obj_property name="ObjectShortName">CLKIN1</obj_property>
+      </wvobject>
+      <wvobject type="logic" fp_name="/tb_LvdsCapturer/MCMM4_BASE_inst/CLKOUT0">
+         <obj_property name="ElementShortName">CLKOUT0</obj_property>
+         <obj_property name="ObjectShortName">CLKOUT0</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject type="group" fp_name="group80">
+      <obj_property name="label">LvdsGen</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject type="array" fp_name="/tb_LvdsCapturer/DUT_LvdsGen/PHASES">
+         <obj_property name="ElementShortName">PHASES[3:0]</obj_property>
+         <obj_property name="ObjectShortName">PHASES[3:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_LvdsCapturer/DUT_LvdsGen/PATTERN">
+         <obj_property name="ElementShortName">PATTERN[3:0][7:0]</obj_property>
+         <obj_property name="ObjectShortName">PATTERN[3:0][7:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_LvdsCapturer/DUT_LvdsGen/eye_pattern">
+         <obj_property name="ElementShortName">eye_pattern[3:0][7:0]</obj_property>
+         <obj_property name="ObjectShortName">eye_pattern[3:0][7:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_LvdsCapturer/DUT_LvdsGen/bs_pattern">
+         <obj_property name="ElementShortName">bs_pattern[3:0][7:0]</obj_property>
+         <obj_property name="ObjectShortName">bs_pattern[3:0][7:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_LvdsCapturer/DUT_LvdsGen/ramp_flat">
+         <obj_property name="ElementShortName">ramp_flat[31:0]</obj_property>
+         <obj_property name="ObjectShortName">ramp_flat[31:0]</obj_property>
+         <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_LvdsCapturer/DUT_LvdsGen/ramp_pattern">
+         <obj_property name="ElementShortName">ramp_pattern[3:0][7:0]</obj_property>
+         <obj_property name="ObjectShortName">ramp_pattern[3:0][7:0]</obj_property>
+      </wvobject>
+      <wvobject type="logic" fp_name="/tb_LvdsCapturer/DUT_LvdsGen/clk">
+         <obj_property name="ElementShortName">clk</obj_property>
+         <obj_property name="ObjectShortName">clk</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_LvdsCapturer/DUT_LvdsGen/out_no_delay">
+         <obj_property name="ElementShortName">out_no_delay[3:0]</obj_property>
+         <obj_property name="ObjectShortName">out_no_delay[3:0]</obj_property>
+         <obj_property name="isExpanded"></obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_LvdsCapturer/DUT_LvdsGen/out">
+         <obj_property name="ElementShortName">out[3:0]</obj_property>
+         <obj_property name="ObjectShortName">out[3:0]</obj_property>
+         <obj_property name="isExpanded"></obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject type="group" fp_name="group1296">
+      <obj_property name="label">FSM Control</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject type="logic" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/FPGA_CLK">
+         <obj_property name="ElementShortName">FPGA_CLK</obj_property>
+         <obj_property name="ObjectShortName">FPGA_CLK</obj_property>
+      </wvobject>
+      <wvobject type="logic" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/RESET">
+         <obj_property name="ElementShortName">RESET</obj_property>
+         <obj_property name="ObjectShortName">RESET</obj_property>
+      </wvobject>
+      <wvobject type="other" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/current_state">
+         <obj_property name="ElementShortName">current_state</obj_property>
+         <obj_property name="ObjectShortName">current_state</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/PATTERN">
+         <obj_property name="ElementShortName">PATTERN[31:0]</obj_property>
+         <obj_property name="ObjectShortName">PATTERN[31:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/PATTERN_SEL">
+         <obj_property name="ElementShortName">PATTERN_SEL[1:0]</obj_property>
+         <obj_property name="ObjectShortName">PATTERN_SEL[1:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/TEST_PATTERN">
+         <obj_property name="ElementShortName">TEST_PATTERN[1:0]</obj_property>
+         <obj_property name="ObjectShortName">TEST_PATTERN[1:0]</obj_property>
+      </wvobject>
+      <wvobject type="logic" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/eye_start">
+         <obj_property name="ElementShortName">eye_start</obj_property>
+         <obj_property name="ObjectShortName">eye_start</obj_property>
+      </wvobject>
+      <wvobject type="logic" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/eye_done">
+         <obj_property name="ElementShortName">eye_done</obj_property>
+         <obj_property name="ObjectShortName">eye_done</obj_property>
+      </wvobject>
+      <wvobject type="logic" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/bitslip_start">
+         <obj_property name="ElementShortName">bitslip_start</obj_property>
+         <obj_property name="ObjectShortName">bitslip_start</obj_property>
+      </wvobject>
+      <wvobject type="logic" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/bitslip_done">
+         <obj_property name="ElementShortName">bitslip_done</obj_property>
+         <obj_property name="ObjectShortName">bitslip_done</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject type="group" fp_name="group94">
+      <obj_property name="label">FSM Eye Calibration</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject type="array" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/DATA_IN_P">
+         <obj_property name="ElementShortName">DATA_IN_P[3:0]</obj_property>
+         <obj_property name="ObjectShortName">DATA_IN_P[3:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/DATA_IN_N">
+         <obj_property name="ElementShortName">DATA_IN_N[3:0]</obj_property>
+         <obj_property name="ObjectShortName">DATA_IN_N[3:0]</obj_property>
+      </wvobject>
+      <wvobject type="other" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/FsmEyeCalibration_inst/int_lane">
+         <obj_property name="ElementShortName">int_lane</obj_property>
+         <obj_property name="ObjectShortName">int_lane</obj_property>
+      </wvobject>
+      <wvobject type="group" fp_name="group215">
+         <obj_property name="label">IDELAYE2</obj_property>
+         <obj_property name="DisplayName">label</obj_property>
+         <wvobject type="logic" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/GEN_IDELAYE2_ISERDES/CLK">
+            <obj_property name="ElementShortName">CLK</obj_property>
+            <obj_property name="ObjectShortName">CLK</obj_property>
+         </wvobject>
+         <wvobject type="logic" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/GEN_IDELAYE2_ISERDES/CLKB">
+            <obj_property name="ElementShortName">CLKB</obj_property>
+            <obj_property name="ObjectShortName">CLKB</obj_property>
+         </wvobject>
+         <wvobject type="logic" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/GEN_IDELAYE2_ISERDES/CLKDIV">
+            <obj_property name="ElementShortName">CLKDIV</obj_property>
+            <obj_property name="ObjectShortName">CLKDIV</obj_property>
+         </wvobject>
+         <wvobject type="group" fp_name="group219">
+            <obj_property name="label">3</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <obj_property name="isExpanded"></obj_property>
+         </wvobject>
+         <wvobject type="group" fp_name="group218">
+            <obj_property name="label">2</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <obj_property name="isExpanded"></obj_property>
+         </wvobject>
+         <wvobject type="group" fp_name="group217">
+            <obj_property name="label">1</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <obj_property name="isExpanded"></obj_property>
+            <wvobject type="logic" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/GEN_IDELAYE2_ISERDES/\GEN_IDELAYE2(1)\/IDELAYE2_wrapper_inst/IDATAIN">
+               <obj_property name="ElementShortName">IDATAIN</obj_property>
+               <obj_property name="ObjectShortName">IDATAIN</obj_property>
+            </wvobject>
+            <wvobject type="logic" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/GEN_IDELAYE2_ISERDES/\GEN_IDELAYE2(1)\/IDELAYE2_wrapper_inst/DATAOUT">
+               <obj_property name="ElementShortName">DATAOUT</obj_property>
+               <obj_property name="ObjectShortName">DATAOUT</obj_property>
+            </wvobject>
+         </wvobject>
+         <wvobject type="group" fp_name="group216">
+            <obj_property name="label">0</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <obj_property name="isExpanded"></obj_property>
+            <wvobject type="logic" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/GEN_IDELAYE2_ISERDES/\GEN_IDELAYE2(0)\/IDELAYE2_wrapper_inst/IDATAIN">
+               <obj_property name="ElementShortName">IDATAIN</obj_property>
+               <obj_property name="ObjectShortName">IDATAIN</obj_property>
+            </wvobject>
+            <wvobject type="logic" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/GEN_IDELAYE2_ISERDES/\GEN_IDELAYE2(0)\/IDELAYE2_wrapper_inst/DATAOUT">
+               <obj_property name="ElementShortName">DATAOUT</obj_property>
+               <obj_property name="ObjectShortName">DATAOUT</obj_property>
+            </wvobject>
+         </wvobject>
+      </wvobject>
+      <wvobject type="logic" fp_name="/tb_LvdsCapturer/DUT_LvdsGen/clk">
+         <obj_property name="ElementShortName">clk</obj_property>
+         <obj_property name="ObjectShortName">clk</obj_property>
+      </wvobject>
+      <wvobject type="logic" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/FsmEyeCalibration_inst/FPGA_CLK">
+         <obj_property name="ElementShortName">FPGA_CLK</obj_property>
+         <obj_property name="ObjectShortName">FPGA_CLK</obj_property>
+      </wvobject>
+      <wvobject type="logic" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/FsmEyeCalibration_inst/START">
+         <obj_property name="ElementShortName">START</obj_property>
+         <obj_property name="ObjectShortName">START</obj_property>
+      </wvobject>
+      <wvobject type="other" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/FsmEyeCalibration_inst/current_state">
+         <obj_property name="ElementShortName">current_state</obj_property>
+         <obj_property name="ObjectShortName">current_state</obj_property>
+      </wvobject>
+      <wvobject type="other" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/FsmEyeCalibration_inst/int_lane">
+         <obj_property name="ElementShortName">int_lane</obj_property>
+         <obj_property name="ObjectShortName">int_lane</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/FsmEyeCalibration_inst/CNTVALUEOUT">
+         <obj_property name="ElementShortName">CNTVALUEOUT[3:0][4:0]</obj_property>
+         <obj_property name="ObjectShortName">CNTVALUEOUT[3:0][4:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+         <obj_property name="isExpanded"></obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/FsmEyeCalibration_inst/IDATAIN">
+         <obj_property name="ElementShortName">IDATAIN[3:0][7:0]</obj_property>
+         <obj_property name="ObjectShortName">IDATAIN[3:0][7:0]</obj_property>
+         <obj_property name="isExpanded"></obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/FsmEyeCalibration_inst/IDATAIN_trunc">
+         <obj_property name="ElementShortName">IDATAIN_trunc[0:3][7:0]</obj_property>
+         <obj_property name="ObjectShortName">IDATAIN_trunc[0:3][7:0]</obj_property>
+         <obj_property name="isExpanded"></obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/FsmEyeCalibration_inst/IDATAIN_trunc_reg0">
+         <obj_property name="ElementShortName">IDATAIN_trunc_reg0[7:0]</obj_property>
+         <obj_property name="ObjectShortName">IDATAIN_trunc_reg0[7:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/FsmEyeCalibration_inst/cnt_stable">
+         <obj_property name="ElementShortName">cnt_stable[4:0]</obj_property>
+         <obj_property name="ObjectShortName">cnt_stable[4:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/FsmEyeCalibration_inst/tap_end">
+         <obj_property name="ElementShortName">tap_end[0:3][4:0]</obj_property>
+         <obj_property name="ObjectShortName">tap_end[0:3][4:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/FsmEyeCalibration_inst/max_cnt_stable">
+         <obj_property name="ElementShortName">max_cnt_stable[0:3][4:0]</obj_property>
+         <obj_property name="ObjectShortName">max_cnt_stable[0:3][4:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/FsmEyeCalibration_inst/tdelay">
+         <obj_property name="ElementShortName">tdelay[4:0]</obj_property>
+         <obj_property name="ObjectShortName">tdelay[4:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject type="group" fp_name="group71">
+      <obj_property name="label">FSM BitSlip Calibration</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject type="array" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/FsmBitSlipCalibration_inst/PATTERN">
+         <obj_property name="ElementShortName">PATTERN[31:0]</obj_property>
+         <obj_property name="ObjectShortName">PATTERN[31:0]</obj_property>
+      </wvobject>
+      <wvobject type="logic" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/FsmBitSlipCalibration_inst/RESET">
+         <obj_property name="ElementShortName">RESET</obj_property>
+         <obj_property name="ObjectShortName">RESET</obj_property>
+      </wvobject>
+      <wvobject type="logic" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/FsmBitSlipCalibration_inst/START">
+         <obj_property name="ElementShortName">START</obj_property>
+         <obj_property name="ObjectShortName">START</obj_property>
+      </wvobject>
+      <wvobject type="logic" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/FsmBitSlipCalibration_inst/FPGA_CLK">
+         <obj_property name="ElementShortName">FPGA_CLK</obj_property>
+         <obj_property name="ObjectShortName">FPGA_CLK</obj_property>
+      </wvobject>
+      <wvobject type="other" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/FsmBitSlipCalibration_inst/current_state">
+         <obj_property name="ElementShortName">current_state</obj_property>
+         <obj_property name="ObjectShortName">current_state</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/FsmBitSlipCalibration_inst/lane">
+         <obj_property name="ElementShortName">lane[3:0]</obj_property>
+         <obj_property name="ObjectShortName">lane[3:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/FsmBitSlipCalibration_inst/IDATAIN">
+         <obj_property name="ElementShortName">IDATAIN[3:0][7:0]</obj_property>
+         <obj_property name="ObjectShortName">IDATAIN[3:0][7:0]</obj_property>
+         <obj_property name="isExpanded"></obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/FsmBitSlipCalibration_inst/cnt_wait">
+         <obj_property name="ElementShortName">cnt_wait[1:0]</obj_property>
+         <obj_property name="ObjectShortName">cnt_wait[1:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/FsmBitSlipCalibration_inst/BITSLIP">
+         <obj_property name="ElementShortName">BITSLIP[3:0]</obj_property>
+         <obj_property name="ObjectShortName">BITSLIP[3:0]</obj_property>
+         <obj_property name="isExpanded"></obj_property>
+      </wvobject>
+      <wvobject type="logic" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/FsmBitSlipCalibration_inst/DONE">
+         <obj_property name="ElementShortName">DONE</obj_property>
+         <obj_property name="ObjectShortName">DONE</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/FsmBitSlipCalibration_inst/IDATAIN_trunc">
+         <obj_property name="ElementShortName">IDATAIN_trunc[0:3][7:0]</obj_property>
+         <obj_property name="ObjectShortName">IDATAIN_trunc[0:3][7:0]</obj_property>
+         <obj_property name="isExpanded"></obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/FsmBitSlipCalibration_inst/pattern_line">
+         <obj_property name="ElementShortName">pattern_line[7:0]</obj_property>
+         <obj_property name="ObjectShortName">pattern_line[7:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject type="group" fp_name="group462">
+      <obj_property name="label">Line Deskew</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject type="group" fp_name="group178">
+         <obj_property name="label">Line Deskew 0</obj_property>
+         <obj_property name="DisplayName">label</obj_property>
+         <obj_property name="isExpanded"></obj_property>
+         <wvobject type="array" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/\GENERATE_LINE_DESKEW(0)\/LineDeskew_ints/CNT_BITSLIP">
+            <obj_property name="ElementShortName">CNT_BITSLIP[3:0]</obj_property>
+            <obj_property name="ObjectShortName">CNT_BITSLIP[3:0]</obj_property>
+         </wvobject>
+         <wvobject type="logic" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/\GENERATE_LINE_DESKEW(0)\/LineDeskew_ints/FPGA_CLK">
+            <obj_property name="ElementShortName">FPGA_CLK</obj_property>
+            <obj_property name="ObjectShortName">FPGA_CLK</obj_property>
+         </wvobject>
+         <wvobject type="array" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/\GENERATE_LINE_DESKEW(0)\/LineDeskew_ints/delay_reg">
+            <obj_property name="ElementShortName">delay_reg[0:7][7:0]</obj_property>
+            <obj_property name="ObjectShortName">delay_reg[0:7][7:0]</obj_property>
+         </wvobject>
+         <wvobject type="other" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/\GENERATE_LINE_DESKEW(0)\/LineDeskew_ints/delay">
+            <obj_property name="ElementShortName">delay</obj_property>
+            <obj_property name="ObjectShortName">delay</obj_property>
+         </wvobject>
+         <wvobject type="array" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/\GENERATE_LINE_DESKEW(0)\/LineDeskew_ints/IDATAIN">
+            <obj_property name="ElementShortName">IDATAIN[7:0]</obj_property>
+            <obj_property name="ObjectShortName">IDATAIN[7:0]</obj_property>
+         </wvobject>
+         <wvobject type="vbus" fp_name="vbus653">
+            <obj_property name="label">IDATAINT Trunc</obj_property>
+            <obj_property name="DisplayName">label</obj_property>
+            <wvobject type="logic" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/\GENERATE_LINE_DESKEW(0)\/LineDeskew_ints/IDATAIN[7]">
+               <obj_property name="ElementShortName">[7]</obj_property>
+               <obj_property name="ObjectShortName">[7]</obj_property>
+            </wvobject>
+            <wvobject type="logic" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/\GENERATE_LINE_DESKEW(0)\/LineDeskew_ints/IDATAIN[6]">
+               <obj_property name="ElementShortName">[6]</obj_property>
+               <obj_property name="ObjectShortName">[6]</obj_property>
+            </wvobject>
+            <wvobject type="logic" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/\GENERATE_LINE_DESKEW(0)\/LineDeskew_ints/IDATAIN[5]">
+               <obj_property name="ElementShortName">[5]</obj_property>
+               <obj_property name="ObjectShortName">[5]</obj_property>
+            </wvobject>
+            <wvobject type="logic" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/\GENERATE_LINE_DESKEW(0)\/LineDeskew_ints/IDATAIN[4]">
+               <obj_property name="ElementShortName">[4]</obj_property>
+               <obj_property name="ObjectShortName">[4]</obj_property>
+            </wvobject>
+         </wvobject>
+         <wvobject type="array" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/\GENERATE_LINE_DESKEW(0)\/LineDeskew_ints/IDATAOUT">
+            <obj_property name="ElementShortName">IDATAOUT[7:0]</obj_property>
+            <obj_property name="ObjectShortName">IDATAOUT[7:0]</obj_property>
+            <obj_property name="isExpanded"></obj_property>
+         </wvobject>
+      </wvobject>
+      <wvobject type="group" fp_name="group179">
+         <obj_property name="label">Line Deskew 1</obj_property>
+         <obj_property name="DisplayName">label</obj_property>
+         <obj_property name="isExpanded"></obj_property>
+         <wvobject type="array" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/\GENERATE_LINE_DESKEW(1)\/LineDeskew_ints/CNT_BITSLIP">
+            <obj_property name="ElementShortName">CNT_BITSLIP[3:0]</obj_property>
+            <obj_property name="ObjectShortName">CNT_BITSLIP[3:0]</obj_property>
+         </wvobject>
+         <wvobject type="logic" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/\GENERATE_LINE_DESKEW(1)\/LineDeskew_ints/FPGA_CLK">
+            <obj_property name="ElementShortName">FPGA_CLK</obj_property>
+            <obj_property name="ObjectShortName">FPGA_CLK</obj_property>
+         </wvobject>
+         <wvobject type="array" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/\GENERATE_LINE_DESKEW(1)\/LineDeskew_ints/delay_reg">
+            <obj_property name="ElementShortName">delay_reg[0:7][7:0]</obj_property>
+            <obj_property name="ObjectShortName">delay_reg[0:7][7:0]</obj_property>
+         </wvobject>
+         <wvobject type="other" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/\GENERATE_LINE_DESKEW(1)\/LineDeskew_ints/delay">
+            <obj_property name="ElementShortName">delay</obj_property>
+            <obj_property name="ObjectShortName">delay</obj_property>
+            <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+         </wvobject>
+         <wvobject type="array" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/\GENERATE_LINE_DESKEW(1)\/LineDeskew_ints/IDATAIN">
+            <obj_property name="ElementShortName">IDATAIN[7:0]</obj_property>
+            <obj_property name="ObjectShortName">IDATAIN[7:0]</obj_property>
+         </wvobject>
+         <wvobject type="array" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/\GENERATE_LINE_DESKEW(1)\/LineDeskew_ints/IDATAOUT">
+            <obj_property name="ElementShortName">IDATAOUT[7:0]</obj_property>
+            <obj_property name="ObjectShortName">IDATAOUT[7:0]</obj_property>
+            <obj_property name="isExpanded"></obj_property>
+         </wvobject>
+      </wvobject>
+      <wvobject type="group" fp_name="group180">
+         <obj_property name="label">Line Deskew 2</obj_property>
+         <obj_property name="DisplayName">label</obj_property>
+         <obj_property name="isExpanded"></obj_property>
+      </wvobject>
+      <wvobject type="group" fp_name="group181">
+         <obj_property name="label">Line Deskew 3</obj_property>
+         <obj_property name="DisplayName">label</obj_property>
+         <obj_property name="isExpanded"></obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/IDATAIN">
+         <obj_property name="ElementShortName">IDATAIN[3:0][7:0]</obj_property>
+         <obj_property name="ObjectShortName">IDATAIN[3:0][7:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/DATA_PHASE">
+         <obj_property name="ElementShortName">DATA_PHASE[3:0][7:0]</obj_property>
+         <obj_property name="ObjectShortName">DATA_PHASE[3:0][7:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject type="group" fp_name="group526">
+      <obj_property name="label">fsm Check Pattern</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject type="logic" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/FsmCheckPattern_inst/FPGA_CLK">
+         <obj_property name="ElementShortName">FPGA_CLK</obj_property>
+         <obj_property name="ObjectShortName">FPGA_CLK</obj_property>
+      </wvobject>
+      <wvobject type="logic" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/FsmCheckPattern_inst/RESET">
+         <obj_property name="ElementShortName">RESET</obj_property>
+         <obj_property name="ObjectShortName">RESET</obj_property>
+      </wvobject>
+      <wvobject type="logic" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/FsmCheckPattern_inst/START">
+         <obj_property name="ElementShortName">START</obj_property>
+         <obj_property name="ObjectShortName">START</obj_property>
+      </wvobject>
+      <wvobject type="other" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/FsmCheckPattern_inst/current_state">
+         <obj_property name="ElementShortName">current_state</obj_property>
+         <obj_property name="ObjectShortName">current_state</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/FsmCheckPattern_inst/IDATAIN">
+         <obj_property name="ElementShortName">IDATAIN[3:0][7:0]</obj_property>
+         <obj_property name="ObjectShortName">IDATAIN[3:0][7:0]</obj_property>
+         <obj_property name="isExpanded"></obj_property>
+      </wvobject>
+      <wvobject type="logic" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/FsmCheckPattern_inst/DONE">
+         <obj_property name="ElementShortName">DONE</obj_property>
+         <obj_property name="ObjectShortName">DONE</obj_property>
+      </wvobject>
+      <wvobject type="logic" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/FsmCheckPattern_inst/FPGA_CLK">
+         <obj_property name="ElementShortName">FPGA_CLK</obj_property>
+         <obj_property name="ObjectShortName">FPGA_CLK</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/FsmCheckPattern_inst/Q_int">
+         <obj_property name="ElementShortName">Q_int[31:0]</obj_property>
+         <obj_property name="ObjectShortName">Q_int[31:0]</obj_property>
+         <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/FsmCheckPattern_inst/Q_reg">
+         <obj_property name="ElementShortName">Q_reg[31:0]</obj_property>
+         <obj_property name="ObjectShortName">Q_reg[31:0]</obj_property>
+         <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/FsmCheckPattern_inst/Q">
+         <obj_property name="ElementShortName">Q[31:0]</obj_property>
+         <obj_property name="ObjectShortName">Q[31:0]</obj_property>
+         <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+         <obj_property name="WaveformStyle">STYLE_ANALOG</obj_property>
+         <obj_property name="isExpanded"></obj_property>
+         <obj_property name="CellHeight">100</obj_property>
+      </wvobject>
+      <wvobject type="logic" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/FsmControl_inst/FsmCheckPattern_inst/detected_error">
+         <obj_property name="ElementShortName">detected_error</obj_property>
+         <obj_property name="ObjectShortName">detected_error</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/GEN_IDELAYE2_ISERDES/\GEN_IDELAYE2(0)\/IDELAYE2_wrapper_inst/IDATAIN">
+      <obj_property name="ElementShortName">IDATAIN</obj_property>
+      <obj_property name="ObjectShortName">IDATAIN</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/GEN_IDELAYE2_ISERDES/\GEN_IDELAYE2(0)\/IDELAYE2_wrapper_inst/DATAOUT">
+      <obj_property name="ElementShortName">DATAOUT</obj_property>
+      <obj_property name="ObjectShortName">DATAOUT</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_LvdsCapturer/DUT_LvdsCapturer/IDATAIN">
+      <obj_property name="ElementShortName">IDATAIN[3:0]</obj_property>
+      <obj_property name="ObjectShortName">IDATAIN[3:0]</obj_property>
+   </wvobject>
+</wave_config>
