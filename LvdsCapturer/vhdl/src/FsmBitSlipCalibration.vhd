@@ -67,10 +67,6 @@ begin
         end if;
     end process;
 
-    -- =============================================================================
-    -- 1. PROCESO SECUENCIAL (Síncrono)
-    -- Cambia de estado con el reloj y gestiona los registros/contadores.
-    -- =============================================================================
     process(FPGA_CLK, RESET)
     begin
         if RESET = '1' then
@@ -115,11 +111,6 @@ begin
         end if; 
     end process;
 
-    -- BITSLIP(int_lane) <= '1' when current_state = FSM_CALIBRATION else '0'; 
-    -- =============================================================================
-    -- 2. PROCESO COMBINACIONAL
-    -- Calcula puramente el estado siguiente de forma inmediata a los cambios.
-    -- =============================================================================
     process(current_state, lane, START, IDATAIN, int_lane, pattern_line, cnt_wait)
     begin
         next_state <= current_state; 

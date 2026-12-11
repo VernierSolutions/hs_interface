@@ -62,10 +62,6 @@ begin
         end if;
     end process;
         
-    -- =============================================================================
-    -- 1. PROCESO SECUENCIAL (Síncrono)
-    -- Cambia de estado con el reloj y gestiona los registros/contadores.
-    -- =============================================================================
     process(FPGA_CLK, RESET)
     begin
         if RESET = '1' then
@@ -100,10 +96,6 @@ begin
         end if; 
     end process;
 
-    -- =============================================================================
-    -- 2. PROCESO COMBINACIONAL
-    -- Calcula puramente el estado siguiente de forma inmediata a los cambios.
-    -- =============================================================================
     process(RESET, current_state, START, Q_int, Q_reg)
     begin
         next_state <= current_state; 

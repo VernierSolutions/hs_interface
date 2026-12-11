@@ -71,7 +71,6 @@ module LvdsGen
             DELAYS[i] = (PHASES[i] / 360.0) * (CLK_SEMI_PERIOD);
         end
         
-        // Opcional: Verificar en la consola que los cálculos son correctos
         $display("[LVDS] Retardos calculados para cada línea: %p", DELAYS);
 
         // ramp_pattern = '1;
@@ -126,7 +125,7 @@ module LvdsGen
         genvar i;
         for (i = 0; i < P; i++) begin : gen_delays
             always @(out_no_delay[i]) begin
-                // Jitter aleatorio de por ejemplo ±50ps (ajusta según tu unidad de tiempo)
+                // Random Jitter
                 automatic real jitter = $urandom_range(0, 100) / 1000.0 - 0.05; 
                 #(0.2 + DELAYS[i] + jitter) out[i] = out_no_delay[i];
                 // #(DELAYS[i]) out[i] = out_no_delay[i];

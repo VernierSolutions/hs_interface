@@ -109,17 +109,17 @@ begin
 		CLK    => CLK,    -- 1-bit input: High-speed clock
 		CLKB   => CLKB,   -- 1-bit input: High-speed secondary clock
 		CLKDIV => CLKDIV, -- 1-bit input: Divided clock
-		OCLK   => '0',   -- 1-bit input: High speed output clock used when INTERFACE_TYPE="MEMORY"
+		OCLK   => '0',    -- 1-bit input: High speed output clock used when INTERFACE_TYPE="MEMORY"
 
 		-- Dynamic Clock Inversions: 1-bit (each) input: Dynamic clock inversion pins to switch clock polarity
 		DYNCLKDIVSEL => '0', -- 1-bit input: Dynamic CLKDIV inversion
-		DYNCLKSEL    => '0',    -- 1-bit input: Dynamic CLK/CLKB inversion
+		DYNCLKSEL    => '0', -- 1-bit input: Dynamic CLK/CLKB inversion
 
 		-- Input Data: 1-bit (each) input: ISERDESE2 data input ports
 		D     => D,     -- 1-bit input: Data input
 		DDLY  => DDLY,  -- 1-bit input: Serial data from IDELAYE2
 		OFB   => '0',   -- 1-bit input: Data feedback from OSERDESE2
-		OCLKB => '0', -- 1-bit input: High speed negative edge output clock
+		OCLKB => '0',   -- 1-bit input: High speed negative edge output clock
 		RST   => RST,   -- 1-bit input: Active high asynchronous reset
 
 		-- SHIFTIN1, SHIFTIN2: 1-bit (each) input: Data width expansion input ports
@@ -189,18 +189,18 @@ begin
 		CLK    => CLK,    -- 1-bit input: High-speed clock
 		CLKB   => CLKB,   -- 1-bit input: High-speed secondary clock
 		CLKDIV => CLKDIV, -- 1-bit input: Divided clock
-		OCLK   => '0',   -- 1-bit input: High speed output clock used when INTERFACE_TYPE="MEMORY"
+		OCLK   => '0',    -- 1-bit input: High speed output clock used when INTERFACE_TYPE="MEMORY"
 
 		-- Dynamic Clock Inversions: 1-bit (each) input: Dynamic clock inversion pins to switch clock polarity
 		DYNCLKDIVSEL => '0', -- 1-bit input: Dynamic CLKDIV inversion
-		DYNCLKSEL    => '0',    -- 1-bit input: Dynamic CLK/CLKB inversion
+		DYNCLKSEL    => '0', -- 1-bit input: Dynamic CLK/CLKB inversion
 
 		-- Input Data: 1-bit (each) input: ISERDESE2 data input ports
-		D     => D,     -- 1-bit input: Data input
-		DDLY  => DDLY,  -- 1-bit input: Serial data from IDELAYE2
-		OFB   => '0',   -- 1-bit input: Data feedback from OSERDESE2
-		OCLKB => '0', -- 1-bit input: High speed negative edge output clock
-		RST   => RST,   -- 1-bit input: Active high asynchronous reset
+		D     => D,    -- 1-bit input: Data input
+		DDLY  => DDLY, -- 1-bit input: Serial data from IDELAYE2
+		OFB   => '0',  -- 1-bit input: Data feedback from OSERDESE2
+		OCLKB => '0',  -- 1-bit input: High speed negative edge output clock
+		RST   => RST,  -- 1-bit input: Active high asynchronous reset
 
 		-- SHIFTIN1, SHIFTIN2: 1-bit (each) input: Data width expansion input ports
 		SHIFTIN1 => SHIFTIN1,

@@ -59,25 +59,6 @@ begin
         DOUT        => delay
     );
 
-    
---    process(FPGA_CLK)
---    begin
---        if rising_edge(FPGA_CLK) then
---            if RESET = '1' then 
---                delay <= 0;
---            else
---                if S = 2 then
---                    delay <= to_integer('0' & CNT_BITSLIP(3 downto 1));
---                elsif S = 4 then
---                    delay <= to_integer("00" & CNT_BITSLIP(3 downto 2));
---                elsif S = 8 then
---                    delay <= to_integer("000" & CNT_BITSLIP(3 downto 3));
---                else
---                    delay <= 0;
---                end if;
---            end if;
---        end if;
---    end process;
 
     process(RESET, delay, delay_reg)
     begin
